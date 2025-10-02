@@ -3,9 +3,9 @@ let nhapDonVi = prompt("Nhập đơn vị (celsius/fahrenheit):").toLowerCase();
 
 switch (nhapDonVi) {
     case "celsius":
-        if (value > -273) {   
-            let fahrenheit = (value * 9 / 5) + 32;
-            console.log(`${fahrenheit} Fahrenheit`);
+        if (nhietDo > -273) {   
+            let fahrenheit = (nhietDo * 9 / 5) + 32;
+            console.log(fahrenheit + " Fahrenheit");
         } else {
             console.log("Giá trị không hợp lệ! (Celsius phải > -273)");
         }
@@ -14,7 +14,7 @@ switch (nhapDonVi) {
     case "fahrenheit":
         if (value > -459.67) {  
             let celsius = (value - 32) * 5 / 9;
-            console.log(`${celsius} Celsius`);
+            console.log(celsius  + "Celsius");
         } else {
             console.log("Giá trị không hợp lệ! (Fahrenheit phải > -459.67)");
         }
